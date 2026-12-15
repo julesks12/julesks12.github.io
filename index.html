@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julius Kissinger — Data Center Technician & Network Technologist</title>
+<meta name="description" content="Professional portfolio of Julius Kissinger: data center operations, fiber optics, break/fix troubleshooting, builds and turn-ups, and floor leadership.">
+<style>
+  :root{
+    --bg:#0d1117; --bg2:#11161d; --card:#161c26; --card2:#1b2331;
+    --line:#2a3444; --text:#e8edf4; --muted:#9fb0c3; --faint:#6b7d94;
+    --accent:#e8a33d; --accent2:#4cc2ff; --good:#3fb97c;
+    --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--bg); color:var(--text); font-family:"Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; line-height:1.6;}
+  a{color:var(--accent2); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 20px 70px;}
+
+  /* Header */
+  header{padding:56px 0 8px; text-align:left;}
+  .eyebrow{color:var(--accent); font-weight:700; letter-spacing:.18em; text-transform:uppercase; font-size:.78rem;}
+  h1{font-size:2.7rem; line-height:1.12; margin:10px 0 6px; font-weight:800;}
+  .role{font-size:1.2rem; color:var(--muted); font-weight:600;}
+  .tagline{margin-top:14px; max-width:720px; color:var(--muted); font-size:1.02rem;}
+  .stats{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px;}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 18px; min-width:150px; flex:1;}
+  .stat .num{font-size:1.55rem; font-weight:800; color:var(--accent);}
+  .stat .lbl{font-size:.82rem; color:var(--muted); margin-top:2px;}
+  .links{margin-top:20px; display:flex; gap:10px; flex-wrap:wrap;}
+  .btn{display:inline-block; padding:9px 18px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); font-weight:600; font-size:.92rem;}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:#191104;}
+  .btn:hover{text-decoration:none; border-color:var(--accent);}
+
+  /* Tabs */
+  nav.tabs{position:sticky; top:0; z-index:10; background:rgba(13,17,23,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); margin-top:34px;}
+  nav.tabs .inner{max-width:1080px; margin:0 auto; padding:0 20px; display:flex; gap:4px; overflow-x:auto;}
+  .tab-btn{appearance:none; background:none; border:none; color:var(--muted); font:inherit; font-weight:700; font-size:.95rem; padding:14px 16px; cursor:pointer; border-bottom:3px solid transparent; white-space:nowrap;}
+  .tab-btn:hover{color:var(--text);}
+  .tab-btn.active{color:var(--accent); border-bottom-color:var(--accent);}
+  section.tab{display:none; padding-top:34px;}
+  section.tab.active{display:block;}
+
+  h2{font-size:1.55rem; margin:26px 0 6px; font-weight:800;}
+  h2:first-child{margin-top:0;}
+  h3{font-size:1.08rem; margin:0 0 6px; font-weight:700;}
+  p.lede{color:var(--muted); max-width:760px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; margin-top:18px;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px;}
+  .card p{color:var(--muted); font-size:.95rem;}
+  .card .tag{display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent2); margin-bottom:8px;}
+  ul.clean{list-style:none; margin-top:8px;}
+  ul.clean li{padding:7px 0 7px 22px; position:relative; color:var(--muted); font-size:.95rem; border-bottom:1px dashed #232c3b;}
+  ul.clean li:last-child{border-bottom:none;}
+  ul.clean li::before{content:"▸"; position:absolute; left:2px; color:var(--accent); font-weight:700;}
+  ul.clean li b{color:var(--text);}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;}
+  .chip{background:var(--card2); border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.85rem; color:var(--text);}
+  .chip span{color:var(--faint);}
+
+  /* Timeline */
+  .timeline{margin-top:16px; border-left:2px solid var(--line); padding-left:24px;}
+  .t-item{position:relative; padding:0 0 24px;}
+  .t-item::before{content:""; position:absolute; left:-31px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--accent); border:3px solid var(--bg);}
+  .t-item .when{color:var(--accent); font-weight:700; font-size:.85rem; letter-spacing:.05em;}
+  .t-item h3{margin-top:2px;}
+  .t-item p{color:var(--muted); font-size:.95rem; max-width:760px;}
+
+  /* Journal */
+  .entry{background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:18px 20px; margin-top:14px;}
+  .entry h3{font-size:1.02rem;}
+  .entry .meta{color:var(--faint); font-size:.8rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:6px;}
+  .entry p{color:var(--muted); font-size:.94rem;}
+  .entry p b{color:var(--text);}
+  .note{background:#131a14; border:1px solid #24402f; color:#a9cbb4; border-radius:10px; padding:14px 18px; font-size:.9rem; margin-top:18px;}
+  footer{margin-top:56px; border-top:1px solid var(--line); padding-top:20px; color:var(--faint); font-size:.85rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  @media (max-width:640px){ h1{font-size:2rem;} .stat{min-width:44%;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Professional Portfolio</div>
+    <h1>Julius Kissinger</h1>
+    <div class="role">Data Center Technician · Network Technologist · Fiber Optics</div>
+    <p class="tagline">Four and a half years of hands-on infrastructure work: hyperscale fiber builds and turn-ups, break/fix troubleshooting, structured validation, and floor leadership. I own problems end to end — read the evidence, fix the cause, prove it three ways, document it so the next tech doesn't have to rediscover it.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">4.5+</div><div class="lbl">Years in IT infrastructure</div></div>
+      <div class="stat"><div class="num">130</div><div class="lbl">Strands in a single multi-strand fiber run</div></div>
+      <div class="stat"><div class="num">12+</div><div class="lbl">Racks placed & turned up on one build</div></div>
+      <div class="stat"><div class="num">12</div><div class="lbl">Techs guided as acting lead</div></div>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="mailto:kissinger.cj2012@yahoo.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/julius-k-a32870b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/julesks12" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+</div>
+
+<nav class="tabs"><div class="inner">
+  <button class="tab-btn active" data-tab="home">Home</button>
+  <button class="tab-btn" data-tab="projects">Highlighted Projects</button>
+  <button class="tab-btn" data-tab="progression">14-Week Progression</button>
+  <button class="tab-btn" data-tab="journal">Triage Journal</button>
+  <button class="tab-btn" data-tab="experience">Experience & Skills</button>
+</div></nav>
+
+<div class="wrap">
+
+<!-- ============ HOME ============ -->
+<section class="tab active" id="tab-home">
+  <h2>Overview</h2>
+  <p class="lede">I'm a data center technician based in the Columbus, Ohio area, currently working inside a hyperscale Meta data center (through EOS IT Solutions). My specialty is the physical layer most people skip past: fiber optics, structured cabling, and the diagnostics that prove a link is truly healthy — not just lit. Along the way I've served as acting lead on a large deployment, built the port map my team validated against, and turned a repeat-ticket pattern into a process fix that got taught to a whole floor.</p>
+
+  <h2>What I Do</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">Break / Fix</span><h3>Troubleshooting</h3><p>Servers that won't power, won't POST, or drop links. Power chain first, then console and out-of-band management, then components — swap tests that prove whether a fault follows the part or stays with the slot.</p></div>
+    <div class="card"><span class="tag">Builds</span><h3>Deployment & Turn-Up</h3><p>Rack placement and stack, multi-strand fiber runs, optic installation, and link validation before anything is handed over. If I sign off on a link, it was tested — not assumed.</p></div>
+    <div class="card"><span class="tag">Process</span><h3>Documentation & MOPs</h3><p>Port maps, validation records, and method-of-procedure discipline. I document patterns, not just tickets — that's how repeat failures get fixed at the root instead of re-cut forever.</p></div>
+    <div class="card"><span class="tag">Leadership</span><h3>Floor Leadership</h3><p>Acting lead for a group of 12 technicians: floor coverage, break rotation so the floor is never unmanned, head counts, and bringing new hires up from shadowing to solo work.</p></div>
+  </div>
+
+  <h2>Architecture — How I Think About a Data Center</h2>
+  <p class="lede">Every outage lives somewhere on a stack. I work it from the bottom up, because the bottom is where the truth is:</p>
+  <ul class="clean">
+    <li><b>Power chain</b> — feed, PDU, PSU. No power means no software answer exists; check the chain before touching a console.</li>
+    <li><b>Physical layer</b> — fiber and copper plant: patch panels, cassettes, bend radius, contamination. Most "network problems" are born here.</li>
+    <li><b>Optics & links</b> — transceiver DOM readings (Tx/Rx light levels, A-side and Z-side), error and flap counters, loopback and link-verifier tests.</li>
+    <li><b>Platform</b> — POST, out-of-band management (BMC/ILOM), minimum-config isolation, memory and ECC behavior.</li>
+    <li><b>OS & services</b> — Linux CLI first: service state, logs, disk and permissions before anyone reaches for hardware.</li>
+    <li><b>Process layer</b> — tickets, MOPs, handoffs. A fix that isn't documented and validated three ways isn't finished.</li>
+  </ul>
+
+  <h2>Key Tech</h2>
+  <div class="chips">
+    <span class="chip">Fiber inspection scope (FIP)</span>
+    <span class="chip">Optical link verifier (OX1 / EXFO)</span>
+    <span class="chip">DOM light-level diagnostics</span>
+    <span class="chip">Visual fault locator (VFL)</span>
+    <span class="chip">Loopback testing</span>
+    <span class="chip">Single-mode (LR, 1310nm) & multimode (SR, 850nm)</span>
+    <span class="chip">DAC / AOC</span>
+    <span class="chip">Linux CLI — systemctl, journalctl, grep</span>
+    <span class="chip">Platform health checks (CLI)</span>
+    <span class="chip">Rack & stack</span>
+    <span class="chip">Structured cabling</span>
+    <span class="chip">Ticket triage & MOP process</span>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="tab" id="tab-projects">
+  <h2>Highlighted Projects</h2>
+  <p class="lede">Three pieces of work that show the range: a build at scale, a process fix, and a troubleshooting system I built for myself and now teach.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Deployment · Leadership</span>
+      <h3>Hyperscale Fiber Build & Turn-Up</h3>
+      <p>On a large data center deployment project, our floor team of about 10 placed over a dozen racks and ran at least that many fiber runs — multi-strand runs of as much as <b>130 strands each</b>. My piece was the <b>port map</b>: I built it, installed optics, and validated links clean before turn-up. After the build I became <b>acting lead for a group of 12 technicians</b> — running floor coverage, staggering breaks so the floor was never unmanned, and keeping the team on the floor and on task.</p>
+      <ul class="clean">
+        <li><b>Result:</b> links validated clean before handover; the port map became the team's working record for validation and turn-up.</li>
+        <li><b>Learned:</b> on a build, the documentation <i>is</i> the product — the next crew can only be as good as the map you leave them.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Process · Documentation</span>
+      <h3>The MOP Catch — Fixing a Repeat-Ticket Pattern</h3>
+      <p>Tickets kept coming back closed but not actually fixed. Instead of just working the queue, I pulled a sample of the repeats and read them side by side. The pattern: MOP steps were being skipped, root causes weren't being addressed, and automation kept re-cutting the same tickets. I documented the pattern and raised it to my manager — the MOP was re-taught to the whole team at an all-hands.</p>
+      <ul class="clean">
+        <li><b>Result:</b> the fix landed at the process level, not the ticket level — one documented pattern instead of endless repeat tickets.</li>
+        <li><b>Learned:</b> when the same failure keeps arriving, the ticket isn't the problem. The process is.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Troubleshooting · Fiber</span>
+      <h3>A Port-Down Procedure That Proves Itself</h3>
+      <p>I built my own sequence for dead and degraded links and I run it the same way every time: read the ticket notes, check transceiver DOM (Tx/Rx light levels, both ends), check flap and error counters, inspect and clean the full pathway including cassettes, run the platform health check, verify with an optical link verifier end to end — then validate the fix three times before closing. On one turn-up, a link read <b>−12 dB against an expected −3</b>; the sequence traced it to a wrong port on the panel, and the corrected link confirmed at <b>−3.1</b> — caught before it ever touched a customer.</p>
+      <ul class="clean">
+        <li><b>Result:</b> a repeatable method that separates dying optics, dirty paths, and human error — and proves which one it was.</li>
+        <li><b>Learned:</b> clean first, measure second, swap last. The reading tells you where to look if you let it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRESSION ============ -->
+<section class="tab" id="tab-progression">
+  <h2>14-Week Progression</h2>
+  <p class="lede">How my capability compounded across a focused 14-week stretch — from floor fundamentals to acting-lead responsibility. Each phase is a milestone, not a diary: what I could do at the end of it that I couldn't do at the start.</p>
+  <div class="timeline">
+    <div class="t-item"><div class="when">Weeks 1–2</div><h3>Floor Fundamentals</h3><p>Safety and ESD discipline, rack layout and airflow, tool standards, ticket hygiene. Learned to read a floor before touching it.</p></div>
+    <div class="t-item"><div class="when">Weeks 3–4</div><h3>Cabling Craft</h3><p>Structured cabling done right: bend radius, dressing, labeling that the next tech can trust. Copper runs and DAC in-rack; first fiber handling under supervision.</p></div>
+    <div class="t-item"><div class="when">Weeks 5–6</div><h3>Fiber Diagnostics</h3><p>Inspection scope work, cleaning discipline, DOM readings. Learned the difference between a dirty path, a dying optic, and a wrong port — by the numbers, not by guessing.</p></div>
+    <div class="t-item"><div class="when">Weeks 7–8</div><h3>Break/Fix Systems</h3><p>Power chain first, POST and out-of-band management, minimum-config isolation, swap tests. Built the habit: a fault either follows the part or stays with the slot — prove which.</p></div>
+    <div class="t-item"><div class="when">Weeks 9–10</div><h3>CLI Fluency</h3><p>Linux diagnostics as the first stop, not the last resort: service state, journal logs, disk and permission checks, platform health commands, transceiver and error counters from the command line.</p></div>
+    <div class="t-item"><div class="when">Weeks 11–12</div><h3>Builds & Validation</h3><p>Full turn-up ownership: port maps, optic installation, end-to-end link verification, validate-three-times discipline before anything is called done.</p></div>
+    <div class="t-item"><div class="when">Weeks 13–14</div><h3>Acting Lead</h3><p>Floor coverage and break rotation for a group of 12, head counts, escalation calls made with evidence in hand, and new hires brought from shadowing to supervised work to solo.</p></div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL ============ -->
+<section class="tab" id="tab-journal">
+  <h2>Triage Journal</h2>
+  <p class="lede">Sanitized field notes — the symptom, the evidence, the fix, and the lesson. No site names, no ticket numbers, no customer details; the troubleshooting is the point.</p>
+
+  <div class="entry"><div class="meta">Fiber · Turn-Up</div><h3>The −12 Reading</h3>
+    <p><b>Symptom:</b> a new link reads −12 dB at the patch against an expected −3. <b>Evidence:</b> optic inspected and cleaned, reading unchanged — so not contamination. Traced the path against the build docs and found the fiber landed on the wrong panel port — one I had flagged in the docs. <b>Fix:</b> moved to the correct port, confirmed −3.1. <b>Lesson:</b> when cleaning doesn't move the number, stop cleaning and start tracing.</p></div>
+
+  <div class="entry"><div class="meta">Fiber · Break/Fix</div><h3>Link Flapping</h3>
+    <p><b>Symptom:</b> link bouncing up and down. <b>Evidence:</b> DOM levels marginal, flap counters climbing. Inspect and clean the full path — end faces and cassettes — then check for a tight bend in the run. <b>Fix:</b> path cleaned and re-dressed; levels stabilized. <b>Lesson:</b> flapping is a physical-layer story until the numbers prove otherwise.</p></div>
+
+  <div class="entry"><div class="meta">Hardware · Memory</div><h3>The Dying DIMM</h3>
+    <p><b>Symptom:</b> intermittent crashes, nothing obviously failed. <b>Evidence:</b> correctable ECC errors climbing on one DIMM over time. <b>Fix:</b> swap test — the errors followed the DIMM, not the slot, so the DIMM was replaced. <b>Lesson:</b> a rising error trend is a failure announcement; read it early and it's a planned swap instead of an outage.</p></div>
+
+  <div class="entry"><div class="meta">Power · Break/Fix</div><h3>No Lights, No POST</h3>
+    <p><b>Symptom:</b> server dark. <b>Evidence:</b> no power means no software answer — worked the power chain first: feed, PDU port, PSU seating. <b>Fix:</b> fault isolated in the chain and corrected; then POST verified through out-of-band management. <b>Lesson:</b> physical layer first. systemctl can't help a server with no power.</p></div>
+
+  <div class="entry"><div class="meta">Linux · Services</div><h3>Service Dead at Boot</h3>
+    <p><b>Symptom:</b> host up, service down after a reboot. <b>Evidence:</b> service state and boot logs pointed at the failure; checked config, disk space, and permissions before touching anything. <b>Fix:</b> corrected the underlying cause, service started clean and stayed up. <b>Lesson:</b> the log usually names the problem — read it before restarting things at random.</p></div>
+
+  <div class="entry"><div class="meta">Process · Pattern</div><h3>Closed But Not Fixed</h3>
+    <p><b>Symptom:</b> the same tickets kept returning. <b>Evidence:</b> a sample of repeats showed skipped MOP steps and unaddressed root causes, with automation re-cutting tickets. <b>Fix:</b> documented the pattern, raised it to management; the MOP was re-taught team-wide. <b>Lesson:</b> escalate the pattern, not just the ticket.</p></div>
+
+  <div class="note">All entries are sanitized composites of real troubleshooting work: symptoms, readings, and methods are accurate; identifying details are removed.</div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="tab" id="tab-experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="t-item"><div class="when">Dec 2025 — Present</div><h3>Data Center Technician I — Meta, New Albany OH (via EOS IT Solutions)</h3><p>Break/fix, fiber diagnostics, and turn-up validation inside a hyperscale data center. Known for the port-down procedure, documentation discipline, and the MOP pattern catch.</p></div>
+    <div class="t-item"><div class="when">Aug — Sep 2026</div><h3>Technical Lead, Deployment Project — Lancaster OH</h3><p>Volunteered as acting lead on a large fiber deployment: 12+ racks, multi-strand runs up to 130 strands, port map ownership, then floor leadership for a group of 12 technicians.</p></div>
+    <div class="t-item"><div class="when">Aug — Dec 2025</div><h3>Technology Operations Analyst — Wells Fargo (via Insight Global)</h3><p>Enterprise technology operations support, including vendor coordination for executive all-hands AV and hardware return/replacement logistics.</p></div>
+    <div class="t-item"><div class="when">Earlier</div><h3>Vendor & Site Coordination — Johnson Controls and others</h3><p>Remote coordination across six sites: carrier test-and-turn-up with Verizon, fiber migrations with AT&T, and large-scale file and records migration work.</p></div>
+  </div>
+
+  <h2>Education & Certification</h2>
+  <ul class="clean">
+    <li><b>Google IT Support Professional Certificate</b> — 2021</li>
+    <li><b>Associate of Science, Information Technology</b> — Southern New Hampshire University, 2022</li>
+    <li><b>BASc, Information Technology</b> — SNHU, in progress</li>
+  </ul>
+
+  <h2>Skills at a Glance</h2>
+  <div class="grid">
+    <div class="card"><h3>Fiber & Cabling</h3><ul class="clean"><li>Fiber inspection, cleaning, and certification workflow</li><li>DOM analysis · loopback · link verification</li><li>Single-mode & multimode plant</li><li>Structured cabling and rack builds</li></ul></div>
+    <div class="card"><h3>Hardware & Systems</h3><ul class="clean"><li>Server break/fix and component isolation</li><li>Power chain and POST troubleshooting</li><li>Linux CLI diagnostics and log analysis</li><li>Out-of-band management (BMC/ILOM)</li></ul></div>
+    <div class="card"><h3>Operations & Leadership</h3><ul class="clean"><li>Ticket triage by impact, urgency, and age</li><li>MOP discipline and process documentation</li><li>Floor coverage and team coordination</li><li>Training new technicians to solo work</li></ul></div>
+  </div>
+
+  <h2>Contact</h2>
+  <p class="lede">Open to data center operations and leadership roles. The fastest way to reach me is email — <a href="mailto:kissinger.cj2012@yahoo.com">kissinger.cj2012@yahoo.com</a> — or through <a href="https://www.linkedin.com/in/julius-k-a32870b6" target="_blank" rel="noopener">LinkedIn</a>.</p>
+</section>
+
+<footer>
+  <span>© 2026 Julius Kissinger</span>
+  <span>Built with HTML/CSS/JS · Hosted on GitHub Pages</span>
+</footer>
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.tab-btn');
+  function activate(name){
+    btns.forEach(b=>b.classList.toggle('active', b.dataset.tab===name));
+    document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('active', s.id==='tab-'+name));
+    if(history.replaceState) history.replaceState(null,'','#'+name);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  btns.forEach(b=>b.addEventListener('click', ()=>activate(b.dataset.tab)));
+  const start = (location.hash||'').replace('#','');
+  if(start && document.getElementById('tab-'+start)) activate(start);
+</script>
+</body>
+</html>
